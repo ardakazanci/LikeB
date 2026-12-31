@@ -44,9 +44,11 @@ likeb/
     └── Type.kt             → Typography
 ```
 
-## Use it
+## Run it
 
-The Gradle wrapper and version catalog aren't in this repository, so it doesn't build as cloned. Copy `MainActivity.kt`, `LikeAnimations.kt` and the theme tokens into a Compose project instead.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later. To build from the terminal, use `./gradlew assembleDebug`.
+
+To use the button in your own project, copy `MainActivity.kt`, `LikeAnimations.kt` and the theme tokens.
 
 ## License
 
